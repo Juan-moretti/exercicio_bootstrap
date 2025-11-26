@@ -1,0 +1,76 @@
+/* ----------------------------- */
+/*        ESTILO GLOBAL          */
+/* ----------------------------- */
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background: #f7f9fb;
+}
+
+/* ----------------------------- */
+/*            HEADER             */
+/* ----------------------------- */
+
+.header {
+    background: #ffffff;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #0d6efd;
+}
+
+/* ----------------------------- */
+/*     ÁREA DO FORMULÁRIO        */
+/* ----------------------------- */
+
+.form-area {
+    min-height: 90vh;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 12px;
+}
+
+.form-card input {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-label {
+    color: #333;
+}
+
+.btn-primary {
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+}
+
+/* Hover refinado */
+.btn-primary:hover {
+    background-color: #084fc0;
+}
+
+/* ----------------------------- */
+/*      Animação profissional    */
+/* ----------------------------- */
+
+.form-card {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp .6s forwards ease-out;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
